@@ -22,4 +22,4 @@ The new range contains the new version, for example `[4.0,4.13.2]`.
 
 ## Link to the Renovate issue or Discussion
 
-<!-- TODO: link -->
+https://github.com/renovatebot/renovate/discussions/49113
